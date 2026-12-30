@@ -9,6 +9,7 @@
 ## 安装与还原
 
 1. 从 [Releases](https://github.com/OBLPlife/RoadRash30th-HD/releases/latest) 下载 `RoadRash_HD_Setup.exe`，放到游戏根目录（与 `RoadRash95.exe` 同级）。
+   GPU 渲染和更多修复请查看 [RoadRash30-MultiFix](https://github.com/magoowa/RoadRash30-MultiFix)。
 2. 双击 EXE，点击 **「安装」**。
 3. 从 Steam 启动游戏。默认自动适配当前分辨率；可在「画面与声音 → 比赛分辨率」中调整。
 
@@ -68,7 +69,7 @@ python build.py
 
 ```powershell
 python build.py --tests
-python tests/test_installer.py --original-dir "D:\Games\RoadRashOriginal"
+python tests/test_installer.py --original-dir "D:\\Games\\RoadRashOriginal"
 ```
 
 渲染源码位于 `src/`，安装器位于 `Installer.cs`、`PatchWindow.cs` 和 `RendererPatch.cs`，测试位于 `tests/`。
