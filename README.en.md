@@ -6,6 +6,8 @@ For the Steam edition of **Road Rash: 30th Anniversary Edition**, build **261059
 
 **Chinese localization:** [RoadRash30th-Chinese](https://github.com/OBLPlife/RoadRash30th-Chinese)
 
+For GPU rendering and additional fixes, see [RoadRash30-MultiFix](https://github.com/magoowa/RoadRash30-MultiFix).
+
 ## Install and Restore
 
 1. Download `RoadRash_HD_Setup.exe` from [Releases](https://github.com/OBLPlife/RoadRash30th-HD/releases/latest) and place it in the game folder, next to `RoadRash95.exe`.
